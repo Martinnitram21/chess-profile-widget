@@ -8,6 +8,10 @@ from .cache import cache
 from .constants_and_b64_assets import *
 from .utils import *
 
+API_HEADERS = {
+    "User-Agent": "chess-profile-widget (username: ha_hotdog; contact: jerichoearl.martin@dssc.edu.ph)",
+    "Accept": "application/json",
+}
 
 class ChessDotCom:
 
