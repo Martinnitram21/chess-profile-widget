@@ -69,7 +69,7 @@ class ChessDotCom:
             stats_resp = stats_future.result()
 
         if profile_resp.status_code != 200:
-            return {"error": "Could not fetch profile data from chess.com"}
+            return {"error": f"Could not fetch profile data from chess.com (status {profile_resp.status_code}): {profile_resp.text[:150]}"}
         profile_body = profile_resp.json()
         profile_summary["username"] = username
         profile_summary["avatar_url"] = profile_body.get("avatar")
